@@ -7,6 +7,13 @@
 * everybody lets PL know what they need to work efficiently
 * we meet 05/27 11am at FMI
 
+## information about API documentation
+
+ * I added a wiki page about the API: https://github.com/lumen-org/LumenReact/wiki/PQL-API. I think eventually this should be part of our generated documentation (see action item of SB above). Let's keep it consistent and at one place. 
+ * other than that there is a couple of places where you can see how query (that is, **a JSON object**) is generated and send as **POST request** to the back end:
+  * `js/app/RemoteModelling.js`: the member function essentially represent the queries that are possible. In each of the member functions there is a call to `PQL.toJSON.<something>` that converts/creates the JSON for the query to the backend.
+  * `js/app/PQL.js`: it contains explicit conversion functions to generate the JSON necessary for queries to the backend. It also interesting as it has definitions for Fields (that is in our new terminology: Dimensions), FieldUsagses (DimensionUsages), and so on
+
 ## content
 
 ### Architecture
