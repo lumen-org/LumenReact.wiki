@@ -1,6 +1,8 @@
 # PQL - Probability Model Query Langauge
 
-This is about the interface to a probabilistic model and what queries such an interface should support
+This is about the interface to a probabilistic model and what queries such an interface should support.
+
+_Disclaimer: this documentation may be a bit out-of-date_
 
 ## PQL Grammar
 
@@ -14,7 +16,7 @@ pql = predict-expr | model-expr | drop-expr ;
 ```
 model-expr = model-clause, as-clause, from-clause, [where-clause];
 
-model-clause = "MODEL" , randomVar, {randomVar};
+model-clause = "MODEL" , dimension, {dimension};
 
 as-clause = "AS" , name;
 ```
@@ -23,11 +25,11 @@ as-clause = "AS" , name;
 ```
 predict-expr = predict-clause, from-clause , [where-clause], [split-by-clause];
 
-predict-clause = "PREDICT" , (randomVar | aggr-randomVar) , {randomVar | aggr-randomVar};
+predict-clause = "PREDICT" , (dimension | aggr-dimension) , {dimension | aggr-dimension};
 
-split-by-clause = "SPLIT BY" , splitVar, {splitVar};
+split-by-clause = "SPLIT BY" , split-dimension, {split-dimension};
 
-aggr-randomVar = aggr , "(" , randomVar , {randomVar} , ")";
+aggr-dimension = aggr , "(" , dimension , {dimension} , ")";
 
 aggr = "density" | "avg" | "max"; /* an aggregation function */
 ```
@@ -43,9 +45,9 @@ from-clause = "FROM" , model | ( "(" , model-expr , ")" );
 
 where-clause = "WHERE" , filter-expr, {filter-expr};
 
-splitVar = splitFct , "(" randomVar , {splitFctArg} ")"
+split-dimension = splitFct , "(" dimension , {splitFctArg} ")"
 
-randomVar = "name"; /* name of a random variable of the model */
+dimension = "name"; /* name of a random variable of the model */
 
 model = "name"; /* name of a model */
 
@@ -55,19 +57,20 @@ splitFctArg = /* argument to a split function */
 ```
 
 ## Examples 
-### Wrapped in a JSON object
 
-note: I replaces "randomVar" by "name"
+In the following the examples are wrapped in a JSON object.
 
-**Idea: I could add a "type" property for each {}**, e.g .
+Note, that "dimension" is here replaced by "name".
+
+**Idea: I could add a "class" property for each {}**, e.g .
 ```
-{"aggregation": "average", "name": "income", "type"="aggr-randomVar"}
+{"aggregation": "average", "name": "income", "class"="aggregation"}
 ```
 instead of 
 ```
 {"aggregation": "average", "name": "income"}
 ```
-to easily identify the lexeems?
+to easy parsing of the lexeems.
 
 **'PREDICT' query:** predicts the average income of over 35ers split by sex:
 ```json
