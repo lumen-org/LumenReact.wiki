@@ -1,11 +1,22 @@
+# 2020-05-27
+
+## action items
+
+* [ ] PL add architectural image and data flow image of current lumen version to wiki
+* [ ] PL adds a user story explaining why we need global dimensions
+* [x] PL adds user stories that illustrate and explain the n:m relations in the ER-diagram
+* [ ] somebody draws an ER diagram and adds it to the wiki
+* [x] KL/LS create a new board for the user stories
+* [ ] we meet again on June 18th
+
 # 2020-05-20 
 
 ## action items
-* PL create wiki page for meeting nots
-* PL send links to documentation about API to others
+* [x] PL create wiki page for meeting notes
+* [x] PL send links to documentation about API to others
 * SB finds a way for neat documentation generation in the fashion of readthedocs and sphinx
 * everybody lets PL know what they need to work efficiently
-* we meet 05/27 11am at FMI
+* [x] we meet 05/27 11am at FMI
 
 ## information about API documentation
 
