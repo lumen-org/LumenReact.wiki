@@ -1,9 +1,14 @@
-### Different tools
-#### JSDocs: converts comments on classes and functions into html pages
-My comment: pretty easy for one file; probably a lot for whole project; a lot of html pages
-#### docsify: runs with a server
-My comment: not very intuitive
-#### ESDocs: generates one page? Still trying to figure it out 
+### Documentation.js
+Pros: 
+- easy to generate
+- pretty html page with documentation or inserted in readme markdown or other markdown document
+- open source under ISC license
+- community owned
+- very recent additions
+
+Cons: 
+- many open issues
+- if there is a bug, we'll probably have to fix it by ourselves.
 
 ###BUT
 Before putting our faith in one of the above, we all have to write more comments in our code -> see for example: https://make.wordpress.org/core/handbook/best-practices/inline-documentation-standards/javascript/
