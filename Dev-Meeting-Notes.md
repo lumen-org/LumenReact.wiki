@@ -2,12 +2,12 @@
 
 ## action items
 
-* [ ] PL add architectural image and data flow image of current lumen version to wiki
+* [x] PL add architectural image and data flow image of current lumen version to wiki
 * [ ] PL adds a user story explaining why we need global dimensions
 * [x] PL adds user stories that illustrate and explain the n:m relations in the ER-diagram
 * [ ] somebody draws an ER diagram and adds it to the wiki
 * [x] KL/LS create a new board for the user stories
-* [ ] we meet again on June 18th
+* [ ] we meet again on June 25th
 
 # 2020-05-20 
 
