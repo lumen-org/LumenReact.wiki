@@ -1,3 +1,13 @@
+# 2020-06-24
+
+## action items
+ * [ ] PL Different visualization for specification -> User stories (Ask Laines for more details)
+ * [ ] PL More user stories: so far, they were helpful and easy understandable
+ * [ ] PL Check whether model training with pci graph works (not super urgent, just nice to see if the backend query would work)
+ * [ ] SB Create page for glossary and start adding terms
+ * [ ] SB create architectural diagram
+ * [ ] all Meet again in person on the July, 15th
+
 # 2020-05-27
 
 ## action items
