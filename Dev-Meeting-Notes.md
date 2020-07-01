@@ -1,7 +1,7 @@
 # 2020-06-24
 
 ## action items
- * [ ] PL Different visualization for specification -> User stories (Ask Laines for more details)
+ * [x] PL Different visualization for specification -> User stories (Ask Laines for more details). PL: for now I cannot think of anything particular. But LS says it wouldn't be hard to add such a thing later in the architecture.
  * [ ] PL More user stories: so far, they were helpful and easy understandable
  * [x] PL Check whether model training with pci graph works (not super urgent, just nice to see if the backend query would work)
    * not possible at the moment, see https://github.com/lumen-org/modelbase/issues/93
