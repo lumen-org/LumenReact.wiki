@@ -3,7 +3,9 @@
 ## action items
  * [ ] PL Different visualization for specification -> User stories (Ask Laines for more details)
  * [ ] PL More user stories: so far, they were helpful and easy understandable
- * [ ] PL Check whether model training with pci graph works (not super urgent, just nice to see if the backend query would work)
+ * [x] PL Check whether model training with pci graph works (not super urgent, just nice to see if the backend query would work)
+   * not possible at the moment, see https://github.com/lumen-org/modelbase/issues/93
+   * however, doc/batch_learning_models.ipynb has a walk-through on how to learn models from data
  * [ ] SB Create page for glossary and start adding terms
  * [ ] SB create architectural diagram
  * [ ] all Meet again in person on the July, 15th
