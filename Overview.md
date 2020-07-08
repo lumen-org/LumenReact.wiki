@@ -12,6 +12,7 @@ The following Figure show the data flow that is triggered by a user interacting 
 
 # Software Design 
 
-The following Figure shows an Entity-Realation-Diagram of the main entities in the Lumen Frontend. 
+The following Figure shows an Entity-Relation-Diagram of the main entities in the Lumen Frontend. 
+
 
 **TODO:SB**
