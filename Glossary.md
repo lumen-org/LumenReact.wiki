@@ -21,5 +21,6 @@ visual UI representation of a model (conveniently called "Schema" there)
 visual representation of a redux store (e.g., Schema) 
 ### VisualizationManagement
 overview of the visual representations of a model, collection of pointers to different stores
+
 equivalent to the backend visualization object; contains all logical dependent units like: visualizationId, plotId, modelId
 ### 
