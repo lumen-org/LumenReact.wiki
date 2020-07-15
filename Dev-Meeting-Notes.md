@@ -7,7 +7,7 @@
    * not possible at the moment, see https://github.com/lumen-org/modelbase/issues/93
    * however, doc/batch_learning_models.ipynb has a walk-through on how to learn models from data
  * [x] SB Create page for glossary and start adding terms
- * [ ] SB create architectural diagram
+ * [x] SB create architectural diagram
  * [ ] all Meet again in person on the July, 15th
 
 # 2020-05-27

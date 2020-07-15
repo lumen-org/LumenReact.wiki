@@ -14,6 +14,10 @@ The following Figure show the data flow that is triggered by a user interacting 
 
 The following Figure shows an Entity-Relation-Diagram of the main entities in the Lumen Frontend. 
 
+
+These are schematic depictions of the Lumen Frontend. Some refactoring is in process, which is why an overview of the actual implementation is given at a later point.
+
 [[images/OverviewSoftwareArchitectureFrontend.jpg|alt=SoftwareArchitectureFrontend]]
-[[images/visObjects.png|alt=RelationModelVis]]
+
+This shows the information flow that underlies the Lumen Frontend.
 [[images/informationFlow.png|alt=informationFlow]]
