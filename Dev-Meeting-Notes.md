@@ -1,6 +1,7 @@
 # 2020-07-31
 ## Topics to talk about
 * Glossary: is it accurate and are the terms well defined? Are there things missing?
+* Future pci graph: when is it planned to be included again? Other graphical representation of that might use a similar layout?
 
 # 2020-06-24
 
