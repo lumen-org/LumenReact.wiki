@@ -1,3 +1,7 @@
+# 2020-07-31
+## Topics to talk about
+* Glossary: is it accurate and are the terms well defined? Are there things missing?
+
 # 2020-06-24
 
 ## action items
