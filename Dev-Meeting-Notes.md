@@ -3,6 +3,7 @@
 * Glossary: is it accurate and are the terms well defined? Are there things missing?
 * Future pci graph: when is it planned to be included again? Other graphical representation of that might use a similar layout?
 * what should our rnd wrapper do? Like what should it do? 
+* How to properly use the intermediate models? 
 
 # 2020-06-24
 
