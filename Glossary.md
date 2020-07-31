@@ -19,7 +19,7 @@ interface between a model and a visualization; here, the dimensions are brought 
 visual UI representation of a model (conveniently called "Schema" there)
 ### View
 visual representation of a redux store (e.g., Schema) 
-### VisualizationManagement
+### VisualizationManager
 overview of the visual representations of a model, collection of pointers to different stores
 
 equivalent to the backend visualization object; contains all logical dependent units like: visualizationId, plotId, modelId
