@@ -1,3 +1,8 @@
+# 2020-09-30
+## Topics
+* short overview of standard plot functionality
+* possible goals for future  
+
 # 2020-07-31
 ## Topics to talk about
 * Glossary: is it accurate and are the terms well defined? Are there things missing?
