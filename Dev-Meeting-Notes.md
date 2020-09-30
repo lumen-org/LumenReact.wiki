@@ -2,6 +2,8 @@
 ## Topics
 * short overview of standard plot functionality
 * possible goals for future  
+* clarify data flow in backend and front end.
+* restructure specifications to be more flexible? 
 
 # 2020-07-31
 ## Topics to talk about
