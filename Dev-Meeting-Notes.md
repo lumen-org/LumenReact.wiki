@@ -4,6 +4,7 @@
 * possible goals for future  
 * clarify data flow in backend and front end.
 * restructure specifications to be more flexible? 
+* ids in backend (models and dimensions (for e.g. differential marginal plots)
 
 # 2020-07-31
 ## Topics to talk about
