@@ -51,5 +51,8 @@ jest.mock("path/to/component", () => (props) => {
 - the next time you run yarn test the component tree will be evaluated and written as argument to `toMatchInlineSnapshot(componentTree)`
 
 # Redux
+look at: https://redux.js.org/recipes/writing-tests
+
+
 todo:: redux
 todo:: id testing >.>
