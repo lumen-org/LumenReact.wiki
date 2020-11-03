@@ -49,9 +49,10 @@ jest.mock("path/to/component", () => (props) => {
 - update snapshots with `yarn test --updateSnapshot` or interactively in watch mode by pressing u or i
 -its also possible to compare to inlinesnapshots `expect(componentAsJson).toMatchInlineSnapshot();`
 - the next time you run yarn test the component tree will be evaluated and written as argument to `toMatchInlineSnapshot(componentTree)`
-
+# React Component Testing 
+see: https://reactjs.org/docs/testing.html
 # Redux
-look at: https://redux.js.org/recipes/writing-tests
+see: https://redux.js.org/recipes/writing-tests
 
 
 todo:: redux
