@@ -73,6 +73,13 @@ describe("Field.js Functionality Test", () => {
 
 # Components
 
+## Structure of test file
+- imports
+- mock all child components
+- before and after setup
+- encapsulate tests with describe
+
+
 ## Workflow
 
 - test the functionality (if it does what it is supposed to, what happens for border cases...)
