@@ -10,5 +10,5 @@ A specification is the interface between a model and a visualization. E.g. for a
 > **_NOTE:_**  Usually you want to create an object which stores and handles the specifications via an uuid.
 - Add tests
 - Integrate new created store into project
-  - The different specifications are handled by the [specifications](files/src/store/specification/actions.js "specifications") store. Add a [constant](files/src/store/specification/constants.js "constant") which defines your case and add a case to the file
+  - The different specifications are handled by the [specifications](src/store/specification/actions.js "specifications") store. Add a [constant](src/store/specification/constants.js "constant") which defines your case and add a case to the file
   - Usually you use a specification with a matching plot, so if you did not already change it change all specifications that they recognize when your plot is called. Right now the only place is here: [PlotMenu]("src/components/PlotMenu/PlotMenuContainer.js")
