@@ -18,7 +18,7 @@ A specification is the interface between a model and a visualization. E.g. for a
 - Create a folder in camelcase named like the specification under LumenReact/src/components
 - Create your specification (the only input is the specification id which can be used to get more information from the React store about the specification)
 - Create a specification type to distinguish the specification from the other [specificationTypes](https://github.com/lumen-org/LumenReact/blob/master/src/states/specifications/specificationTypes "states/specifications/specificationTypes")
-- include the specification under [specification](https://github.com/lumen-org/LumenReact/blob/master/src/sections/Specification/Specification.js "src/sections/Specification/Specification.js") by the specification type
+- include the new specification under [specification](https://github.com/lumen-org/LumenReact/blob/master/src/sections/Specification/Specification.js "src/sections/Specification/Specification.js") by the specification type
 - for drag & drop add the "add to your specification" and "delete from your specification" cases to the [FieldItemContainer](https://github.com/lumen-org/LumenReact/blob/master/src/components/FieldItem/FieldItemContainer.js "src/components/FieldItem/FieldItemContainer.js") 
 
 ## How to integrate the new specification component into the LumenReact store
