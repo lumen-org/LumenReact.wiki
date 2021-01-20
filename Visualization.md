@@ -17,7 +17,7 @@ A specification is the interface between a model and a visualization. E.g. for a
 > **_EXAMPLE:_** The specification for the Multiplot: [Multispecification](https://github.com/lumen-org/LumenReact/blob/master/src/components/MultiSpecification "src/components/MultiSpecification")
 - Create a folder in camelcase named like the specification under LumenReact/src/components
 - Create your specification (the only input is the specification id which can be used to get more information from the React store about the specification)
-- Create a specification type to distinguish the specification from the other [specificationTypes](https://github.com/lumen-org/LumenReact/blob/master/src/states/specifications/specificationTypes "states/specifications/specificationTypes")
+- Create a specification type to distinguish the specification from the other [specificationTypes](https://github.com/lumen-org/LumenReact/blob/master/src/states/specifications/specificationTypes.js "states/specifications/specificationTypes")
 - include the new specification under [specification](https://github.com/lumen-org/LumenReact/blob/master/src/sections/Specification/Specification.js "src/sections/Specification/Specification.js") by the specification type
 - for drag & drop add the "add to your specification" and "delete from your specification" cases to the [FieldItemContainer](https://github.com/lumen-org/LumenReact/blob/master/src/components/FieldItem/FieldItemContainer.js "src/components/FieldItem/FieldItemContainer.js") 
 
@@ -28,7 +28,7 @@ A specification is the interface between a model and a visualization. E.g. for a
 > **_NOTE:_**  Usually you want to create an object which stores and handles the specifications by their uuid which is given by the specification store. This object has at least the methods: createNewXXXSpecification, removeXXXSpecification, addToXXXSpecification and deleteFromXXXSpecification
 - Add tests
 - Integrate the new created store into project
-  - The different specifications are handled by the [specifications](https://github.com/lumen-org/LumenReact/blob/master/src/states/specifications/actions.js "src/states/specifications/actions.js") store. Add a [constant](https://github.com/lumen-org/LumenReact/blob/master/src/states/specification/constants.js "src/states/specification/constants.js") which defines your case and add a case to the file
+  - The different specifications are handled by the [specifications](https://github.com/lumen-org/LumenReact/blob/master/src/states/specifications/actions.js "src/states/specifications/actions.js") store. Add a [constant](https://github.com/lumen-org/LumenReact/blob/master/src/states/specification/specificationTypes.js "src/states/specification/specificationTypes.js") which defines your case and add a case to the file (this is the same as when creating a new specification component, so it should already be done)
   - Usually you use a specification with a matching plot, so if you did not already change it, change all specifications that they recognize when your corresponding plot is called. Right now the only place is here: [PlotMenu]("https://github.com/lumen-org/LumenReact/blob/master/src/components/PlotMenu/PlotMenuContainer.js" "src/components/PlotMenu/PlotMenuContainer.js")
 
 # Plots
