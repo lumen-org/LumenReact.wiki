@@ -3,7 +3,7 @@ Why?
 Material-UI provides an easy way to extend our existing framework and makes it possible to use components like a drawer and snackbars. Another advantage is that we can change the theme on the fly.
 
 ## Add styles
-### FunctionalComponent
+### Functional components
 styles.js
 ```
 import { makeStyles } from '@material-ui/core/styles';
@@ -31,7 +31,7 @@ const SubSettingsGenerator = (props) => {
 }
 ```
 
-### Classcomponent
+### Class components
 
 styles.js
 ```
