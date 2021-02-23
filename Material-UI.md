@@ -44,7 +44,7 @@ const useStyles = theme => ({
 export default useStyles
 ```
 
-Classcomponent
+ClassComponent.js
 ```
 import useStyles from "./styles"
 import { withStyles } from '@material-ui/core/styles';
